@@ -1,1 +1,3 @@
-Before cloning or forking this repository, please see `Temporary Repository Warning <https://github.com/Ravenbrook/mps-temporary/wiki/Temporary-Repository-Warning>`__
+Please see the `MPS home page`_ for general information about the MPS.
+
+.. _`MPS home page`: http://www.ravenbrook.com/project/mps/
